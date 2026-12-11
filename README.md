@@ -14,6 +14,7 @@ The repository contains:
 
 - `framos-imx900-sipl-l4t39.2.1.patch`: the driver, as a patch for NVIDIA's SIPL sources
 - `nito-files/`: ISP tuning files, `IMX900.nito` (colour) and `mono/IMX900.nito`
+- `Changelog.txt`: changes in each version
 - `LICENSE`, `LICENSE.NVIDIA`: license texts, see [License](#license)
 - `README.md`: this file
 
@@ -110,6 +111,7 @@ in the wiki.
 
 - [Wiki](https://github.com/framosimaging/framos-jetson-sipl-drivers/wiki)
 - [Release notes l4t-r39.2.1](https://github.com/framosimaging/framos-jetson-sipl-drivers/wiki/Release-Notes-l4t-r39.2.1)
+- [Releases](https://github.com/framosimaging/framos-jetson-sipl-drivers/releases): versions and their changes, see also `Changelog.txt`
 
 ## Further reading
 

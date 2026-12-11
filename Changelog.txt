@@ -1,0 +1,31 @@
+v1.0.0.0 (2026-12-03)
+==========================
+    - Initial GitHub release
+    - Support for L4T-39.2.1 (JetPack 7.2.1)
+    - Jetson AGX Thor, Camera over Ethernet through the
+      Lattice CPNX100-ETH-SENSOR-BRIDGE
+    - supported sensors & features:
+        - IMX900 colour (ISP tuned) and mono (ISP not tuned),
+          detected at runtime:
+            - Gain
+            - Exposure
+            - Frame rate
+            - Conversion gain (IMX900_CONVERSION_GAIN)
+            - Controller/Target synchronization
+            - Fast and sequential trigger (IMX900_TRIGGER_MODE)
+    - configs:
+        - IMX900               2048x1552    72.07 fps   colour, mono
+        - IMX900_BIN2X2_MONO   1024x720    160.02 fps   mono
+        - examples: IMX900_CAM1, IMX900_DUAL, IMX900_DUAL_SYNC, IMX900_J5_SEQ
+    - ISP tuning files for colour (tuned) and mono (not tuned)
+
+Versioning (since v1.0.0.0)
+==========================
+    Version PLATFORM.MAJOR.MINOR.PATCH, git tag l4t-r<L4T>-framos-v<version>,
+    e.g. l4t-r39.2.1-framos-v1.0.0.1
+    PLATFORM - new L4T/JetPack version
+    MAJOR    - change that needs users to change their commands, scripts,
+               configs, ISP files or hardware setup
+    MINOR    - new sensor, mode, config or feature
+    PATCH    - bug fixes, ISP (NITO) tuning updates
+    README and wiki changes do not get a version.
